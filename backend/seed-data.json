@@ -1,0 +1,48 @@
+{
+  "navigation": [
+    { "id": 1, "title": "Books", "slug": "books" },
+    { "id": 2, "title": "Fiction", "slug": "fiction-books" }
+  ],
+  "categories": [
+    {
+      "id": 101,
+      "navigation_id": 1,
+      "title": "Crime & Thriller",
+      "slug": "crime-thriller",
+      "url": "https://www.worldofbooks.com/en-gb/collections/thriller-and-suspense-books"
+    },
+    {
+      "id": 102,
+      "navigation_id": 2,
+      "title": "Modern Fiction",
+      "slug": "modern-fiction",
+      "url": "https://www.worldofbooks.com/en-gb/collections/modern-fiction-books"
+    }
+  ],
+  "products": [
+    {
+      "id": 1001,
+      "category_id": 101,
+      "title": "The Thursday Murder Club",
+      "author": "Richard Osman",
+      "price": 5.49,
+      "image_url": "https://images.worldofbooks.com/en-gb/9780241988268.jpg",
+      "source_id": "9780241988268",
+      "description": "In a peaceful retirement village, four unlikely friends meet weekly...",
+      "rating": 4.8,
+      "reviews_count": 1250
+    },
+    {
+      "id": 1002,
+      "category_id": 101,
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "price": 4.99,
+      "image_url": "https://images.worldofbooks.com/en-gb/9781409181637.jpg",
+      "source_id": "9781409181637",
+      "description": "Alicia Berenson's life is seemingly perfect...",
+      "rating": 4.5,
+      "reviews_count": 890
+    }
+  ]
+}

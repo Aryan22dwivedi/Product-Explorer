@@ -1,0 +1,9 @@
+{
+	"id": "VWeUyR9L5vTUwJ8",
+	"json": "{\"id\":\"VWeUyR9L5vTUwJ8\",\"url\":\"https://www.worldofbooks.com/en-gb/collections/modern-fiction-books\",\"loadedUrl\":\"https://www.worldofbooks.com/en-gb/collections/modern-fiction-books\",\"uniqueKey\":\"https://www.worldofbooks.com/en-gb/collections/modern-fiction-books-1768561393184\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\"},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-01-16T11:03:59.472Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.worldofbooks.com/en-gb/collections/modern-fiction-books-1768561393184",
+	"url": "https://www.worldofbooks.com/en-gb/collections/modern-fiction-books"
+}

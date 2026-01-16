@@ -1,0 +1,9 @@
+{
+	"id": "YGG6eSdc1miUlMb",
+	"json": "{\"id\":\"YGG6eSdc1miUlMb\",\"url\":\"https://www.worldofbooks.com/en-gb/collections/thriller-and-suspense-books\",\"loadedUrl\":\"https://www.worldofbooks.com/en-gb/collections/thriller-and-suspense-books\",\"uniqueKey\":\"https://www.worldofbooks.com/en-gb/collections/thriller-and-suspense-books-1768561346275\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\"},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-01-16T11:03:11.387Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.worldofbooks.com/en-gb/collections/thriller-and-suspense-books-1768561346275",
+	"url": "https://www.worldofbooks.com/en-gb/collections/thriller-and-suspense-books"
+}

@@ -1,0 +1,810 @@
+{
+  "usableSessionsCount": 10,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_wbWy0DYTqD",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:51:30.819Z",
+      "createdAt": "2026-01-16T11:01:30.819Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_Tzt8ci8F6C",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-01-16T11:01:44.852Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/en-gb",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:12.747Z",
+            "lastAccessed": "2026-01-16T11:02:12.747Z"
+          },
+          {
+            "key": "cart_currency",
+            "value": "USD",
+            "expires": "2026-01-30T11:01:56.636Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:12.748Z",
+            "lastAccessed": "2026-01-16T11:02:12.748Z"
+          },
+          {
+            "key": "swym-session-id",
+            "value": "\"fpquzise2lwgk8pla87fhpfhg8kuu0zrp4410eh9ssu5du9b0q3jx49cxqjj41gj\"",
+            "expires": "2026-01-16T11:32:12.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:12.749Z",
+            "lastAccessed": "2026-01-16T11:02:12.749Z"
+          },
+          {
+            "key": "swym-pid",
+            "value": "\"rTqgRVolwLgMEf6yEmnpwLNUailSACsmlQlC0eL5Bfw=\"",
+            "expires": "2027-01-16T11:01:51.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:12.749Z",
+            "lastAccessed": "2026-01-16T11:02:12.749Z"
+          },
+          {
+            "key": "__eventn_id",
+            "value": "j6ewnd72sl.1768561308",
+            "expires": "2027-02-20T11:01:51.675Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:12.749Z",
+            "lastAccessed": "2026-01-16T11:02:12.749Z"
+          },
+          {
+            "key": "cart",
+            "value": "hWN7fgfvGIEwAhqtwz6knZm0%3Fkey%3D7ee9eac1c08166946cac399c3bd8d164",
+            "expires": "2026-02-16T11:01:56.310Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:12.757Z",
+            "lastAccessed": "2026-01-16T11:02:12.757Z"
+          },
+          {
+            "key": "swym-v-ckd",
+            "value": "1",
+            "expires": "2026-01-16T11:31:57.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:12.757Z",
+            "lastAccessed": "2026-01-16T11:02:12.757Z"
+          },
+          {
+            "key": "swym-swymRegid",
+            "value": "\"99-AZrxxMi0jBiQuGpeq_rbRsYIqGJEKam2zAqDSyXv0HuI3UCepzSuAhzPDQ3A_tFZLpo6SlGRJNuMdQGkjsONU3Mjkuy9x3m_4Fc2WcIXWXySBUt7cQSQ1sbjtDILbYhKNbF9JaN8frX7qA76hswLYgSIeJl28NgMe_l6J0Hc\"",
+            "expires": "2027-01-16T11:01:59.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:12.758Z",
+            "lastAccessed": "2026-01-16T11:02:12.758Z"
+          },
+          {
+            "key": "swym-email",
+            "value": "null",
+            "expires": "2027-01-16T11:01:57.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:12.758Z",
+            "lastAccessed": "2026-01-16T11:02:12.758Z"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AZvGd-DPAAEAnHwLBWcjd2-FV5qPl4K8iXlPD1V3lZTV8UK-fPNat8CF4U4wQFXIgCPC8KQ5p0DLUAVi1X52cJBHP-HuNiGsVZyzJPqClLJ2XMWnALr4DbaHUCfYzolJrRmznXz32yz7HFGgO-XxSjzfj71PnlWY99VhvdkswfefvhQAquTeBxMQhC1SAjkWGCnevmBYEkbXQWf_besm6Td5g5b01LNCpxGr9Zrd2PpJOA2movuIKI0jaqSnkNW-6HvppFt17vS7GifukqZZR5tfdHPlgCbrIyW8CEUPt9096B9Yf9b_DkTjvgzB-sOqldqMxTggZmItNzhMhNJKuH3ht59VALTn6I46nIKcsmACQH_QbTnj3xZlv5_-QSuUbvXAQJUOHPAzWu39Q3cuzvyT5LCbkdFPoz2C:",
+            "expires": "2027-01-16T11:01:59.288Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:12.758Z",
+            "lastAccessed": "2026-01-16T11:02:12.758Z"
+          },
+          {
+            "key": "OptanonConsent",
+            "value": "isGpcEnabled=0&datestamp=Fri+Jan+16+2026+16%3A31%3A59+GMT%2B0530+(India+Standard+Time)&version=202506.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=99cb73b3-3ebe-498a-9271-0490d59155b8&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.worldofbooks.com%2Fen-gb%2Fcollections%2Fmodern-fiction-books&groups=C0003%3A0%2CC0004%3A0%2CC0002%3A0%2CC0001%3A1",
+            "expires": "2027-01-16T11:01:59.000Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:12.759Z",
+            "lastAccessed": "2026-01-16T11:02:12.759Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:51:30.830Z",
+      "createdAt": "2026-01-16T11:01:30.830Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_QesNDo7OSj",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:52:27.519Z",
+      "createdAt": "2026-01-16T11:02:27.519Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_n9NcluVk1J",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-01-16T11:02:31.958Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/en-gb",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:57.515Z",
+            "lastAccessed": "2026-01-16T11:02:57.515Z"
+          },
+          {
+            "key": "cart_currency",
+            "value": "USD",
+            "expires": "2026-01-30T11:02:44.868Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "swym-session-id",
+            "value": "\"5a33bglm64lcgq25z2y3ebk0xbscvzy4r3chh9n9j0be2k178ivc3bew2sq6e3ao\"",
+            "expires": "2026-01-16T11:32:43.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "swym-pid",
+            "value": "\"rTqgRVolwLgMEf6yEmnpwLNUailSACsmlQlC0eL5Bfw=\"",
+            "expires": "2027-01-16T11:02:37.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "__eventn_id",
+            "value": "1pqp70xb3o.1768561353",
+            "expires": "2027-02-20T11:02:37.737Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "cart",
+            "value": "hWN7fgkjfXU1EbO6xmyIK4IO%3Fkey%3D1a2177a159e08e11260ef7f61432c0a4",
+            "expires": "2026-02-16T11:02:43.615Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "swym-v-ckd",
+            "value": "1",
+            "expires": "2026-01-16T11:32:40.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "swym-swymRegid",
+            "value": "\"GUwhQW9MsJTCtA_sup14hcw0P98jrJnX8kwDrOdb341DKYLdcGClO3f_quCSM3fzasMWuzYH2ujhe0aXW-dpedI13QRoZvHBoPxQ43syHySTkczJmYZxRIKy-mNTIfmkX5LK2T9VsXWRJwUpSnB6Ce2h5BgFgm18jsaDjLBVnbA\"",
+            "expires": "2027-01-16T11:02:42.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "swym-email",
+            "value": "null",
+            "expires": "2027-01-16T11:02:40.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "_shopify_y",
+            "value": "0c0dd71c-2c47-4f0f-b64a-0354314ae5e2",
+            "expires": "2027-01-16T17:02:44.868Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "_shopify_s",
+            "value": "a675f25d-e2c5-47d5-baf1-f926b318e82f",
+            "expires": "2026-01-16T11:32:44.868Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AZvGeJqsAAEAlqmnwJBY-bXidHW9weQcHKx1PWJaNahaBlguRrDA8yADhxJDmqbiDpWP7-vOezP9bOnMg8qj8dsegtv1OvdB1bFW0iuOpKl9ERXHsL3o0fZY8uPw2hJFy-azlzJHMWS6co4TvStk2O3Imlm7yo8NiLpyyEHjGpDO_v_5vl7Wf2SmNh5Pt_po7LqUybL7KZAO5pH11H8qiwY00topri4bvF0_Hxi7asib2KeJNm7Mx_iWGBsD9YbcJEQ8CCaPd0lOf83SnUXL2gC5EsQnYXDaOe4fZyruwmCfs6tBnQbQHUwWZsDv9CQhiTJEVtO3gVE1PM-wfCKprHlnfE5GN4kydJ7WeApthuEcdeDimaGLFDeuKpCNQfsrisBIPGUL67JrBKZsdUt2TXcFdvgudD6A_A:",
+            "expires": "2027-01-16T11:02:43.616Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          },
+          {
+            "key": "OptanonConsent",
+            "value": "isGpcEnabled=0&datestamp=Fri+Jan+16+2026+16%3A32%3A43+GMT%2B0530+(India+Standard+Time)&version=202506.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=628f7a6d-6005-4e0a-a28e-943edda5bdab&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.worldofbooks.com%2Fen-gb%2Fcollections%2Fthriller-and-suspense-books&groups=C0003%3A0%2CC0004%3A0%2CC0002%3A0%2CC0001%3A1",
+            "expires": "2027-01-16T11:02:43.000Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-16T11:02:57.516Z",
+            "lastAccessed": "2026-01-16T11:02:57.516Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:52:27.521Z",
+      "createdAt": "2026-01-16T11:02:27.521Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_SgD97wVWRf",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:53:14.332Z",
+      "createdAt": "2026-01-16T11:03:14.332Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_iHBytA0taV",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-01-16T11:03:18.445Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/en-gb",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "cart_currency",
+            "value": "USD",
+            "expires": "2026-01-30T11:03:32.264Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "__eventn_id",
+            "value": "7pg7tyogdk.1768561401",
+            "expires": "2027-02-20T11:03:26.941Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "cart",
+            "value": "hWN7fgpo0uUsirO28kCtp2bk%3Fkey%3Dcde76d731f114048f2ca2b863a28c60c",
+            "expires": "2026-02-16T11:03:31.967Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "swym-session-id",
+            "value": "\"bsikqce9qbhx3b2o47v3n71umjbx1tkrgh1tmd77g2yormb054wfwv4u4mgaxt0p\"",
+            "expires": "2026-01-16T11:33:45.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "swym-pid",
+            "value": "\"rTqgRVolwLgMEf6yEmnpwLNUailSACsmlQlC0eL5Bfw=\"",
+            "expires": "2027-01-16T11:03:32.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "swym-v-ckd",
+            "value": "1",
+            "expires": "2026-01-16T11:33:34.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "swym-swymRegid",
+            "value": "\"RLYIQUYix6vJTKTMc0KnXMw2wGXiRQsGouopOsegPmex7CCPZOfLUOT0W0QU6IDJea_7QvBNW0uSPy7s4c8ytr9wOfPvUSl9RoaDNXl6ycl9oZhpZTa461tesVYE8ee8_5AxkOV7uIAsmGBYkLvdJhAxXhBysKvC6nqBuRwNbXs\"",
+            "expires": "2027-01-16T11:03:38.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:03:48.461Z",
+            "lastAccessed": "2026-01-16T11:03:48.461Z"
+          },
+          {
+            "key": "swym-email",
+            "value": "null",
+            "expires": "2027-01-16T11:03:34.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:03:48.462Z",
+            "lastAccessed": "2026-01-16T11:03:48.462Z"
+          },
+          {
+            "key": "OptanonConsent",
+            "value": "isGpcEnabled=0&datestamp=Fri+Jan+16+2026+16%3A33%3A38+GMT%2B0530+(India+Standard+Time)&version=202506.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=c09b8af5-676b-4563-befb-aa98341baabf&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.worldofbooks.com%2Fen-gb%2Fcollections%2Fmodern-fiction-books&groups=C0003%3A0%2CC0004%3A0%2CC0002%3A0%2CC0001%3A1",
+            "expires": "2027-01-16T11:03:38.000Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-16T11:03:48.462Z",
+            "lastAccessed": "2026-01-16T11:03:48.462Z"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AZvGeU-CAAEAnDhEGL_vJ_hlTiwUjJ0dQgLiDEcOmp3WUE6lSCGMwNZqhNmI4uySDk2A5Qe9Wcfbbq7tzWP153lUum1JoG2g9zqWksVC5YhcCW7xxalQ6b6Rxj8twy7tF_gKrqY-I_nEk1vNGLfvRkT-9fb0EBX5pS4vhlv0dZPKFybCkjPtXUnIiPs5cwKqZXb6rfbdb25OR3O4YTOfwkmqqJ9U0ujS0GB4PjHToceL2ORjlxA9DQ_DWLGzi7yHh3AvNtXMRoXtnCpxon5dEqRE7UG49OsoL3oFST1p4TR1_OGwOOCyUqYwEpDPxc0y2K0i9rIsxG2QSel0FG-uN4w3GKNvHPdTYyOKzCHzUDseog65MobNKqAZgYldRdFVOI8Wb-Q4nkQ-7au4XzaiRlYzXPb2V0fNvOtyZ9CHNZ9RKUh5JWfTggZvPQ:",
+            "expires": "2027-01-16T11:03:45.783Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-01-16T11:03:48.462Z",
+            "lastAccessed": "2026-01-16T11:03:48.462Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:53:14.334Z",
+      "createdAt": "2026-01-16T11:03:14.334Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_XtxCYQzxD6",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:54:02.182Z",
+      "createdAt": "2026-01-16T11:04:02.182Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_fexTysirEt",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-01-16T11:04:06.674Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/en-gb",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:04:32.833Z",
+            "lastAccessed": "2026-01-16T11:04:32.833Z"
+          },
+          {
+            "key": "cart_currency",
+            "value": "USD",
+            "expires": "2026-01-30T11:04:20.691Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:04:32.833Z",
+            "lastAccessed": "2026-01-16T11:04:32.833Z"
+          },
+          {
+            "key": "__eventn_id",
+            "value": "t5a6vu37ky.1768561448",
+            "expires": "2027-02-20T11:04:12.541Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:04:32.834Z",
+            "lastAccessed": "2026-01-16T11:04:32.834Z"
+          },
+          {
+            "key": "cart",
+            "value": "hWN7fgucPMla4DOZXNtlmAnk%3Fkey%3Dc3aac3e96e470aa100fe02c4edb932cc",
+            "expires": "2026-02-16T11:04:19.259Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:04:32.834Z",
+            "lastAccessed": "2026-01-16T11:04:32.834Z"
+          },
+          {
+            "key": "swym-session-id",
+            "value": "\"bs9m1glj3qg1a6z5benbv52kbhswb3fyx9tb648opd7ppbqba48wg496rj7xjmgg\"",
+            "expires": "2026-01-16T11:34:32.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:04:32.834Z",
+            "lastAccessed": "2026-01-16T11:04:32.834Z"
+          },
+          {
+            "key": "swym-pid",
+            "value": "\"rTqgRVolwLgMEf6yEmnpwLNUailSACsmlQlC0eL5Bfw=\"",
+            "expires": "2027-01-16T11:04:16.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:04:32.834Z",
+            "lastAccessed": "2026-01-16T11:04:32.834Z"
+          },
+          {
+            "key": "swym-v-ckd",
+            "value": "1",
+            "expires": "2026-01-16T11:34:20.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:04:32.834Z",
+            "lastAccessed": "2026-01-16T11:04:32.834Z"
+          },
+          {
+            "key": "swym-swymRegid",
+            "value": "\"IUfAIZ-3fQTvppGjjEGy2PHbJpwlC4N1tJfwx6p92gEj3vIKZUssBbZ97BTq9aQppEcbweOU4_MLVZI8MRnY52LU20ZK6fEqF_PQAD-XLyX9fhU6tmMSleHow1p_JFtwihVnNYlxh4Gen0TxLLCUfO6ys5S8MzyuWHl7ocB6t6s\"",
+            "expires": "2027-01-16T11:04:23.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:04:32.835Z",
+            "lastAccessed": "2026-01-16T11:04:32.835Z"
+          },
+          {
+            "key": "swym-email",
+            "value": "null",
+            "expires": "2027-01-16T11:04:20.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:04:32.835Z",
+            "lastAccessed": "2026-01-16T11:04:32.835Z"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AZvGegjXAAEAheZGNS2MEBvUx4lnxVPHjiZ4JJt0X7ponmr2GNafVPs3b1lS1N3NSA9oT6Kl6LBR4_ZOhGuzU_b-D8m21_EZstGqWmRUd2_zypPGElgRv62LFPmCBF623Bs5WKbkISH93xeJoN6sVLqeUK5tCC5wmG9S7G2Nr8asUBKUm-deowyexiQ2djPO1ax9Z_j-LBh2GcekNH8pvCyDb7MW7UD19042CRaf02XcODdT7K_rR9XoXOgVJCwcac_dOwr1-4jD_1Hm9jF6KTfJLUi5ofw0NbfOJzT6rQgy1H2OH0PNsMRjFv3etNYqTW-yWZ2YYNvlsfxZWOgGKzW5NfJL_dtyg-c0FnkmxlWphlSXnbnBabxCdcL0YnkaukOaif7OOWyVi3kROcTHzc0R0wTw_Phb57g:",
+            "expires": "2027-01-16T11:04:23.144Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-01-16T11:04:32.835Z",
+            "lastAccessed": "2026-01-16T11:04:32.835Z"
+          },
+          {
+            "key": "OptanonConsent",
+            "value": "isGpcEnabled=0&datestamp=Fri+Jan+16+2026+16%3A34%3A23+GMT%2B0530+(India+Standard+Time)&version=202506.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=d39d55f7-e48a-4c74-8b7d-6238e1a86cd3&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.worldofbooks.com%2Fen-gb%2Fcollections%2Fthriller-and-suspense-books&groups=C0003%3A0%2CC0004%3A0%2CC0002%3A0%2CC0001%3A1",
+            "expires": "2027-01-16T11:04:23.000Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-16T11:04:32.836Z",
+            "lastAccessed": "2026-01-16T11:04:32.836Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:54:02.184Z",
+      "createdAt": "2026-01-16T11:04:02.184Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_r5mmIZPvgb",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:54:39.475Z",
+      "createdAt": "2026-01-16T11:04:39.475Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_jgS7DcAygB",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.0",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "localization",
+            "value": "IN",
+            "expires": "2027-01-16T11:04:44.065Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/en-gb",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "cart_currency",
+            "value": "USD",
+            "expires": "2026-01-30T11:04:52.708Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "cart",
+            "value": "hWN7fgyLBlzkhTsYyw6Obqbc%3Fkey%3D6a4fca0ec4e0198ed9bf9538884ea97a",
+            "expires": "2026-02-16T11:04:52.382Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "swym-session-id",
+            "value": "\"4j0anme3t4b1aer8yju0g9qy4q6pdipghkh4g3rzk5ts95yllscmrgw53dpe9qhw\"",
+            "expires": "2026-01-16T11:35:08.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "swym-pid",
+            "value": "\"rTqgRVolwLgMEf6yEmnpwLNUailSACsmlQlC0eL5Bfw=\"",
+            "expires": "2027-01-16T11:04:50.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "swym-v-ckd",
+            "value": "1",
+            "expires": "2026-01-16T11:34:52.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "swym-swymRegid",
+            "value": "\"5ksLg_Mh_g5GuY2TLrOB0cKNKHGWEV0BSnobi5KDg3XOqzr7s0lZGe36Mqo3AMRxFq9eQ0iYOV2N5a4p64tUEvrN0da-W6RBx1aC49N5gpoLsGixNC5lMpS3Tl65of_VReJOBDvNUs-CghGlR_CKRlCxObGtAZ2jhrP4-4IwgNY\"",
+            "expires": "2027-01-16T11:04:55.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "swym-email",
+            "value": "null",
+            "expires": "2027-01-16T11:04:52.000Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "OptanonConsent",
+            "value": "isGpcEnabled=0&datestamp=Fri+Jan+16+2026+16%3A34%3A55+GMT%2B0530+(India+Standard+Time)&version=202506.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=b4e6c4af-4e0d-4040-8d48-903eeff362e5&interactionCount=0&isAnonUser=1&landingPath=https%3A%2F%2Fwww.worldofbooks.com%2Fen-gb%2Fcollections%2Fthriller-and-suspense-books&groups=C0003%3A0%2CC0004%3A0%2CC0002%3A0%2CC0001%3A1",
+            "expires": "2027-01-16T11:04:55.000Z",
+            "domain": "worldofbooks.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          },
+          {
+            "key": "_shopify_essential",
+            "value": ":AZvGep0vAAEAtdPdFuqt0wpuDtSiqCx7tggD9kPaCgMoG8r7N-muyGALdgn-zfNWfxH8w02Pa2nhlq-FXZrO6oQVhipM7Te0WaIAjrw4mX-Qu3eOWIY57cSIzblPH1GWK2WM60A1LDRXDNk0KBKkUBXl1xjyMgVrpYUapvXkpn2cH_kJkO1pCuDU9I4JEEIFQTdYDPaRVsaRF2RpG-yRUDDDpwEZk6OL7J2zJOYNCvZcidChh4XosbUNGC7NX_ilu3_bmmzBFqCqqogstfN1puGCEe8buNpkYRc_dr20XgtgqNqvJ63jMK_SgLglT0VLkbCZkzXIG9uZttFnbAcY-hz86h7Ei5TwH32H-38Yn25Ga9TPdPIEpc3OngvF8_JcVRGHA1_DqjB-Hy7g98-VaWi5AxMhEsonFIiS4xnE5J5sd6090j6iGgNMlQ:",
+            "expires": "2027-01-16T11:05:09.585Z",
+            "domain": "www.worldofbooks.com",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-01-16T11:05:09.861Z",
+            "lastAccessed": "2026-01-16T11:05:09.861Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-01-16T11:54:39.478Z",
+      "createdAt": "2026-01-16T11:04:39.478Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    }
+  ]
+}
