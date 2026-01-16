@@ -40,7 +40,7 @@ export default function AboutPage() {
             <h3 className="text-xl font-bold text-gray-900">Contact</h3>
             <p>
               Built by <strong>Aryan Kumar Dwivedi</strong>.<br />
-              Source code available on <a href="#" className="text-blue-600 hover:underline">GitHub</a>.
+              Source code available on <a href="https://github.com/Aryan22dwivedi/Product-Explorer" className="text-blue-600 hover:underline">GitHub</a>.
             </p>
           </div>
         </div>
