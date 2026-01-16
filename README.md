@@ -126,14 +126,16 @@ Runs on **[http://localhost:3001](http://localhost:3001)**
 ## 🧪 Scraper in Action
 
 1. Open the app
-2. Click a category (e.g. *Crime & Thriller*)
-3. Backend logs show:
+2. Click on (books or fiction) next to search bar
+3. click on category (e.g. *Crime & Thriller*)
+4. Backend logs show:
 
    ```
    🚀 TRIGGER: Queueing scrape...
    ```
-4. A Chromium window opens briefly (stealth scrape)
-5. UI updates with **live book data**
+   wait untill it complety scrap from site 
+5. A Chromium window opens briefly (stealth scrape)
+6. UI updates with **live book data**
 
 ---
 
